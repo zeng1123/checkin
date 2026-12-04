@@ -1,20 +1,6 @@
 {
   "version": 1,
   "days": {
-    "2026-11-24": {
-      "policyVersion": 1,
-      "targetAt": "2026-11-24T01:21:00.000Z",
-      "accounts": [
-        {
-          "account": 1,
-          "status": "manual_required",
-          "attempts": 1,
-          "nextAttemptAt": null,
-          "reason": "turnstile",
-          "lastAttemptAt": "2026-11-24T09:51:17.835Z"
-        }
-      ]
-    },
     "2026-11-25": {
       "policyVersion": 1,
       "targetAt": "2026-11-25T02:14:00.000Z",
@@ -96,6 +82,19 @@
           "nextAttemptAt": null,
           "reason": "turnstile",
           "lastAttemptAt": "2026-11-30T08:15:22.767Z"
+        }
+      ]
+    },
+    "2026-12-04": {
+      "policyVersion": 1,
+      "targetAt": "2026-12-04T01:31:00.000Z",
+      "accounts": [
+        {
+          "account": 1,
+          "status": "pending",
+          "attempts": 0,
+          "nextAttemptAt": "2026-12-04T01:31:00.000Z",
+          "reason": "scheduled"
         }
       ]
     }
