@@ -91,10 +91,10 @@
       "accounts": [
         {
           "account": 1,
-          "status": "pending",
+          "status": "missed",
           "attempts": 0,
-          "nextAttemptAt": "2026-12-11T01:43:00.000Z",
-          "reason": "scheduled"
+          "nextAttemptAt": null,
+          "reason": "daily_cutoff"
         }
       ]
     }
