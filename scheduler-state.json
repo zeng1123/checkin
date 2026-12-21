@@ -91,10 +91,10 @@
       "accounts": [
         {
           "account": 1,
-          "status": "in_flight",
+          "status": "retry_wait",
           "attempts": 1,
-          "nextAttemptAt": null,
-          "reason": "request_started",
+          "nextAttemptAt": "2026-12-21T06:44:30.538Z",
+          "reason": "network",
           "lastAttemptAt": "2026-12-21T05:35:09.462Z"
         }
       ]
