@@ -91,10 +91,10 @@
       "accounts": [
         {
           "account": 1,
-          "status": "in_flight",
+          "status": "failed",
           "attempts": 1,
           "nextAttemptAt": null,
-          "reason": "request_started",
+          "reason": "api_error",
           "lastAttemptAt": "2026-12-26T05:49:17.438Z"
         }
       ]
